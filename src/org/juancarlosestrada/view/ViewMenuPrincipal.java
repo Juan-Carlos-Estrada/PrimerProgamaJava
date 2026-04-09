@@ -18,6 +18,10 @@ public class ViewMenuPrincipal {
         
         while (opcionMenu == 0){
             System.out.println("Bienvenido, Seleccione una opcion: ");
+            System.out.println("1. Operaciones Matemáticas");
+            System.out.println("2. Operaciones de Texto");
+            System.out.println("3. Operaciones de Logica");
+            System.out.println("4. Salir de el Sistema");
             opcionMenu = Integer.parseInt(leer.nextLine());
         
     }
