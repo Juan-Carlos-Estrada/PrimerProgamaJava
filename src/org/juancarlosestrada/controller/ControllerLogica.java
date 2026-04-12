@@ -10,4 +10,13 @@ package org.juancarlosestrada.controller;
  */
 public class ControllerLogica {
     
+    public boolean verificadorEdad(int edad){
+        if(edad >= 18){
+            return true;
+        }else{
+            return false;
+        }
+    }
+    
+    
 }

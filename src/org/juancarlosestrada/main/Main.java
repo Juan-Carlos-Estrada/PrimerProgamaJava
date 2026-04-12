@@ -1,5 +1,6 @@
 
 package org.juancarlosestrada.main;
+import org.juancarlosestrada.controller.ControllerLogica;
 import org.juancarlosestrada.view.ViewMenuPrincipal;
 
 /**
@@ -10,9 +11,11 @@ public class Main {
 
     public static void main(String[] args) {
         ViewMenuPrincipal menu = new ViewMenuPrincipal();
+        ControllerLogica logica = new ControllerLogica();
+        System.out.println("es mayor de edad? "+logica.verificadorEdad(18));
         
         System.out.println("Mi primer programa");
-        menu.mostrarMenu();
+        //menu.mostrarMenu();
                 
     }
     
