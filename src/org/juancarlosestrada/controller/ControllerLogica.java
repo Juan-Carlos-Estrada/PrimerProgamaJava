@@ -90,6 +90,13 @@ public class ControllerLogica {
     
     }
     
+   public boolean validaCadena(String cadena1,String cadena2){
+       if(cadena1.equals(cadena2)){
+           return true;
+       }else{
+           return false;
+       }
    
+   }
     
 }
