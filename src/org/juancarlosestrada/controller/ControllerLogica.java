@@ -26,5 +26,14 @@ public class ControllerLogica {
         }
     }
     
+    public String semaforo(String color){
+        if(color.equals("verde")){
+            return "Avanzar";
+        }else if(color.equals("amarillo")){
+            return "Precaución";
+        }else{
+            return "Detenerse";
+        }
+    }
     
 }
