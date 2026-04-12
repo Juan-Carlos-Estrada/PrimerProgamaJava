@@ -17,6 +17,7 @@ public class Main {
         System.out.println("el numero esta en el rango? "+logica.validaRango(3, 4, 10));
         System.out.println("Login " +logica.loginSimple("admin", "1234"));
         System.out.println("anio Bisiesto " +logica.anioBisiesto(2024));
+        System.out.println("El numero mayor es: "+logica.numeroMayor(0, 10));
         
         System.out.println("Mi primer programa");
         //menu.mostrarMenu();
