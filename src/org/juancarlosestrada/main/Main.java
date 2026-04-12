@@ -13,6 +13,7 @@ public class Main {
         ViewMenuPrincipal menu = new ViewMenuPrincipal();
         ControllerLogica logica = new ControllerLogica();
         System.out.println("es mayor de edad? "+logica.verificadorEdad(18));
+        System.out.println("es numero par? "+logica.verificadorNumeroPar(4));
         
         System.out.println("Mi primer programa");
         //menu.mostrarMenu();
