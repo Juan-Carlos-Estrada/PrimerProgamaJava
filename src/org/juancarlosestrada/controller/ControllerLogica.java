@@ -36,4 +36,12 @@ public class ControllerLogica {
         }
     }
     
+    public boolean validaRango(int numero, int min, int max){
+        if(numero >= min && numero <= max){
+            return true;
+        }else{
+            return false;
+        }
+    }
+    
 }
