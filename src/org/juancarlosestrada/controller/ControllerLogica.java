@@ -70,5 +70,13 @@ public class ControllerLogica {
   
     }
   
+    public boolean validarNota(int nota){
+        if(nota >= 60){
+            return true;
+        }else{
+            return false;
+        }
+        
+    }
     
 }
