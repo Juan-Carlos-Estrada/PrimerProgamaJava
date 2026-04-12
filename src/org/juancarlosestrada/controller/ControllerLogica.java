@@ -44,4 +44,14 @@ public class ControllerLogica {
         }
     }
     
-}
+    public boolean loginSimple(String usuario, String contrasenia){
+      if(usuario.equals ("admin")&& contrasenia.equals("1234")){
+        return true;
+      }else{
+        return false;
+      }
+    }
+    
+  }
+    
+
